@@ -1,0 +1,13 @@
+# 问问镇涛｜AI 电商助手、商品视频提示词与爆款复刻
+
+> 问问镇涛，郑镇涛的 AI 电商实操答疑与商品视频创作助手。写或改即梦、Seedance 带货视频提示词，排查商品变形、包装文字错误、画面与配音不一致，按参考片换成自己的产品、爆款复刻、提示词裂变、三视图与故事板。也处理课后排错、素材处理提示词和明确要求的知识维护。只要视频诊断报告或多条素材对比时优先用对应分析技能。Product video prompts, storyboard and troubleshooting.
+
+商品事实、参考图或出错的提示词。仅写文案无需视频生成接口。
+
+- [Skill](https://github.com/zhengzhentao86/wenwen-zhentao/blob/main/skills/wenwen-zhentao/SKILL.md)
+- [Installation](https://github.com/zhengzhentao86/wenwen-zhentao/blob/main/docs/INSTALLATION.md)
+- [Example](https://github.com/zhengzhentao86/wenwen-zhentao/blob/main/docs/public/EXAMPLES.md)
+- [FAQ](https://github.com/zhengzhentao86/wenwen-zhentao/blob/main/docs/public/FAQ.md)
+- [Related skills](https://zhengzhentao86.github.io/ai-ecommerce-skills/)
+
+License: CC BY-NC 4.0 · 商业用途需另行授权

@@ -1,6 +1,22 @@
-# 问问镇涛
+# 问问镇涛｜AI 电商助手、商品视频提示词与爆款复刻
 
-基于郑镇涛实操知识的 AI 电商落地顾问与创作助手。安装后输入 `/zt`，直接说问题或发素材。
+AI e-commerce assistant for product video prompts, storyboards and troubleshooting · [English](README_EN.md) · [郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/)
+
+**原创内容仅限非商业使用，商业用途需另行授权。**
+
+> 给单手开盖的随行杯写一条 15 秒竖屏视频提示词。保留杯身文字，不添加没说过的功能。
+
+**输出示例（教学演示）**　0–3 秒，通勤者一手拎包，另一只手拿杯，拇指移到杯盖按钮。3–7 秒，近景固定机位，拇指按下，杯盖弹开。7–12 秒，人物单手举杯喝水，拎包的手保持不动。12–15 秒，杯子放回桌上，正面朝镜头。全片沿用参考图的杯型、文字和颜色，禁止补写保温时长。
+
+**准备材料**　商品事实、参考图或出错的提示词。仅写文案无需视频生成接口。
+
+[下载完整安装包](https://github.com/zhengzhentao86/wenwen-zhentao/releases/latest/download/wenwen-zhentao-install.zip) · [安装指南](docs/INSTALLATION.md) · [使用案例](docs/public/EXAMPLES.md) · [常见问题](docs/public/FAQ.md) · [场景选择](docs/public/USE-CASES.md)
+
+```bash
+npx skills add zhengzhentao86/wenwen-zhentao --skill wenwen-zhentao zt
+```
+
+[短视频诊断 S5](https://github.com/zhengzhentao86/doubao-video-diagnosis) · [多视频对比复盘 S6](https://github.com/zhengzhentao86/doubao-video-comparison)
 
 [![版本](https://img.shields.io/github/v/release/zhengzhentao86/wenwen-zhentao)](https://github.com/zhengzhentao86/wenwen-zhentao/releases/latest)
 [![许可：CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](LICENSE)
@@ -91,7 +107,7 @@ wenwen-zhentao/
 
 ## 当前版本与验证
 
-v0.5.2 加入安装后与首次使用的欢迎介绍、使用示例和作者联系方式，包含 191 条答疑与方法。知识正文沿用 v0.5.0；许可和更新机制沿用 v0.5.1。
+v0.5.3 增加中文触发与分析技能分工。v0.5.2 加入安装后与首次使用的欢迎介绍、使用示例和作者联系方式，包含 191 条答疑与方法。知识正文沿用 v0.5.0；许可和更新机制沿用 v0.5.1。
 
 原有知识版的 96 项工程检查通过；58 道检索题原问前五命中 56 道，其余两道用操作关键词定位成功。本机 Codex 的 16 道定向答题计划完成 12 道，独立 AI 评阅为 11 道通过、1 道有小项遗漏；其余 4 道网络超时未评分。公开发行改动的检查见 [版本说明](docs/RELEASE-NOTES-0.5.1.md)。
 

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "files": {
-    "CHANGELOG.md": "f7e09df66f5d1dd36fc983f7f20d645b7173bd432062792712a50ff29a99b8e1",
+    "CHANGELOG.md": "a9617b2d4df93af0f3e13a3b5cb90cb62a1c443fdec018a5f90b15bb8fc76e16",
     "LICENSE.txt": "694b099e585b8d10b60974d6579701ce5b4d238ecc0143ea2f3149562d9f30e2",
-    "README.md": "699a8738753252e1c71a25a828fc5bbbf5b67e99c64d5ce357ef4726146c6c08",
-    "SKILL.md": "bee22eb52541fd398348f2d87e25cab30d14e92a74d71665e817ac4677ff4a27",
+    "README.md": "c1c334bfefa27cbd8e4ac89129773cadc372138a3b5d001b18b6b81214d018a2",
+    "SKILL.md": "797e960d67fe722293af8c1ecede2188c57cd4c1f2fc6e379ab24e82fb7b3560",
     "agents/openai.yaml": "d5050556a7b2f43794ac0940f95bd2c88b303a381914a48e988b9a367d64e23e",
     "knowledge/INDEX.md": "3069a0ca6732f99683e86e128f9aa377207aec8a0375db73b6a20431b2e2ac46",
     "knowledge/METHODS.md": "848c7cb75df94f5c82b47a79d2053b50b3ec17a27f54d58f27636084b08a3b45",
@@ -210,11 +210,11 @@
     "references/creative/quality-check.md": "880ff643a698e64905530c0eb5c655b45dbdd734d881ee14ef73b31dd7910895",
     "references/creative/video-recreation.md": "64a5842c7d85ccb6e8dc6fc32882505bbdd9d81bf6536dc327e70b6cda9ab357",
     "references/media-troubleshooting.md": "cbc3a26c21e20cf4ced22da34072ac3da12c87c6105ba83078b384dbb2e27c49",
-    "references/routing.md": "c6c2eb6dc9dfc266e0333f96342d5797db6f6266465026bc33c1625eb04530b0",
+    "references/routing.md": "3218504ac4ef96b0da1872d54b37fbec5fecfee75db1be951c47cdf38fc3eb30",
     "references/updates.md": "be992240c355146aef1efb60b969d66a94c28ab0f7262a0ce58415612c4f980e",
     "references/welcome.md": "f9fd8f8ed37feb7b58e9682ce268cbf903c28630e37295aee64041cb4e0edc84",
     "scripts/search.py": "805610a31ee96f6d25c804b5645c9d53d79c69441f413c05efde0e829d4ca1e0",
     "scripts/update.py": "e75d85a45d7bf630014e80af822fade751adc10618aef4ee3b078cd52b5173c7",
-    "version.json": "6ce5218d82ceb0e087cb919851c7a4e42eae4074f8a9d17e4fb218d56fb9753d"
+    "version.json": "b4cdee28ee2ef05bea5bcabda4d8a7381b95ae590e620d69d37254628766fb25"
   }
 }
