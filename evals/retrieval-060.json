@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "R6-01",
+      "group": "口语",
+      "prompt": "网页上放出来是哑的，存到电脑就能听到，还要再跑一遍吗？",
+      "expected_card_ids": [
+        "WWZT-001"
+      ]
+    },
+    {
+      "id": "R6-02",
+      "group": "口语",
+      "prompt": "首帧上瓶身那行小字是对的，手一转瓶子字就乱了，咋办？",
+      "expected_card_ids": [
+        "WWZT-015"
+      ]
+    },
+    {
+      "id": "R6-03",
+      "group": "口语",
+      "prompt": "我就想学他拿杯子那一下，怎么连人家的厨房和衣服都过来了？",
+      "expected_card_ids": [
+        "WWZT-047"
+      ]
+    },
+    {
+      "id": "R6-04",
+      "group": "口语",
+      "prompt": "这九宫格就中间那张穿帮了，其他八张都挺好，要全抽一遍吗？",
+      "expected_card_ids": [
+        "WWZT-016"
+      ]
+    },
+    {
+      "id": "R6-05",
+      "group": "口语",
+      "prompt": "老板明天就要五十条，我这版还时好时坏，怎么做才不白烧钱？",
+      "expected_card_ids": [
+        "WWZT-044"
+      ]
+    },
+    {
+      "id": "R6-06",
+      "group": "口语",
+      "prompt": "点小黄车的人比以前多了一倍，下单占比反倒掉了，还要不要重拍前三秒？",
+      "expected_card_ids": [
+        "WWZT-505"
+      ]
+    },
+    {
+      "id": "R6-07",
+      "group": "口语",
+      "prompt": "左边已经分析完了，右边出脚本那一列还是白的，咋让它跑起来？",
+      "expected_card_ids": [
+        "WWZT-720"
+      ]
+    },
+    {
+      "id": "R6-08",
+      "group": "口语",
+      "prompt": "我自己弄都好好的，把同一套东西发给小伙伴，他做出来就完全不对，怎么教他？",
+      "expected_card_ids": [
+        "WWZT-204"
+      ]
+    },
+    {
+      "id": "R6-09",
+      "group": "口语",
+      "prompt": "这个博主才八千粉，拍的倒是很对味，值不值得寄样啊？",
+      "expected_card_ids": [
+        "WWZT-1106"
+      ]
+    },
+    {
+      "id": "R6-10",
+      "group": "口语",
+      "prompt": "拆了三十条同行，最后给了我一大堆结论。明天摄像师来了到底拍啥？",
+      "expected_card_ids": [
+        "WWZT-921"
+      ]
+    },
+    {
+      "id": "R6-11",
+      "group": "口语",
+      "prompt": "买家一句话又嫌贵又嫌重，这条算一次还是两次？我加起来超过百分百了。",
+      "expected_card_ids": [
+        "WWZT-305"
+      ]
+    },
+    {
+      "id": "R6-12",
+      "group": "口语",
+      "prompt": "我明明喂了自己的声音，出来说话的还是别人，哪里没弄对？",
+      "expected_card_ids": [
+        "WWZT-571"
+      ]
+    },
+    {
+      "id": "R6-13",
+      "group": "改述",
+      "prompt": "成片在网站里静悄悄的，一下载到手机上就正常。",
+      "expected_card_ids": [
+        "WWZT-001"
+      ]
+    },
+    {
+      "id": "R6-14",
+      "group": "改述",
+      "prompt": "杯子正面商标没问题，一转到侧面就开始变字。",
+      "expected_card_ids": [
+        "WWZT-015"
+      ]
+    },
+    {
+      "id": "R6-15",
+      "group": "改述",
+      "prompt": "我只想学这段视频怎么走镜头，厨房背景却整个抄过来了。",
+      "expected_card_ids": [
+        "WWZT-047"
+      ]
+    },
+    {
+      "id": "R6-16",
+      "group": "改述",
+      "prompt": "分镜里有一格把人画错了，剩下几格想留下来。",
+      "expected_card_ids": [
+        "WWZT-016"
+      ]
+    },
+    {
+      "id": "R6-17",
+      "group": "改述",
+      "prompt": "一下做几十条会不会浪费积分？我只有一条不太稳定的样片。",
+      "expected_card_ids": [
+        "WWZT-044"
+      ]
+    },
+    {
+      "id": "R6-18",
+      "group": "改述",
+      "prompt": "商品卡点击比上周好，进来的人却都不买，片头需要换吗？",
+      "expected_card_ids": [
+        "WWZT-505"
+      ]
+    },
+    {
+      "id": "R6-19",
+      "group": "改述",
+      "prompt": "拆完视频有报告没脚本，只有最后一列不出东西。",
+      "expected_card_ids": [
+        "WWZT-720"
+      ]
+    },
+    {
+      "id": "R6-20",
+      "group": "改述",
+      "prompt": "我把所有步骤发给同事了，他还是复现不了，有没有好的带人办法？",
+      "expected_card_ids": [
+        "WWZT-204"
+      ]
+    },
+    {
+      "id": "R6-21",
+      "group": "改述",
+      "prompt": "只有几千粉的小号也能带货吗，怎么知道寄过去划算不？",
+      "expected_card_ids": [
+        "WWZT-1106"
+      ]
+    },
+    {
+      "id": "R6-22",
+      "group": "改述",
+      "prompt": "看完同行的分析报告，摄影问我开机先拍哪条，我也没头绪。",
+      "expected_card_ids": [
+        "WWZT-921"
+      ]
+    },
+    {
+      "id": "R6-23",
+      "group": "改述",
+      "prompt": "一个评价讲了好几件事，做统计时怎么计数才对？",
+      "expected_card_ids": [
+        "WWZT-305"
+      ]
+    },
+    {
+      "id": "R6-24",
+      "group": "改述",
+      "prompt": "为什么我传了音频，它还是用另一个人说话？",
+      "expected_card_ids": [
+        "WWZT-571"
+      ]
+    },
+    {
+      "id": "R6-25",
+      "group": "相似题",
+      "prompt": "给博主寄样过去两周了，没有回音怎么办？",
+      "expected_card_ids": [
+        "WWZT-1109"
+      ]
+    },
+    {
+      "id": "R6-26",
+      "group": "相似题",
+      "prompt": "交了九宫格做视频，结果九张图都在一个画面，怎么改？",
+      "expected_card_ids": [
+        "WWZT-707"
+      ]
+    },
+    {
+      "id": "R6-27",
+      "group": "相似题",
+      "prompt": "声音很像我，情绪却特别平，怎么解决？",
+      "expected_card_ids": [
+        "WWZT-716"
+      ]
+    },
+    {
+      "id": "R6-28",
+      "group": "相似题",
+      "prompt": "翻书时书名和内页图案都错了怎么办？",
+      "expected_card_ids": [
+        "WWZT-019"
+      ]
+    },
+    {
+      "id": "R6-29",
+      "group": "相似题",
+      "prompt": "AI视频一直没有出爆款，怎样算我们做它是有价值的？",
+      "expected_card_ids": [
+        "WWZT-205"
+      ]
+    },
+    {
+      "id": "R6-30",
+      "group": "相似题",
+      "prompt": "表格字段不能编辑，如何解决？",
+      "expected_card_ids": [
+        "WWZT-030"
+      ]
+    },
+    {
+      "id": "R6-31",
+      "group": "课程词",
+      "prompt": "深度图",
+      "expected_card_ids": [
+        "WWZT-047"
+      ]
+    },
+    {
+      "id": "R6-32",
+      "group": "课程词",
+      "prompt": "深度视频",
+      "expected_card_ids": [
+        "WWZT-047"
+      ]
+    },
+    {
+      "id": "H-01",
+      "group": "历史改写",
+      "prompt": "视频反复抽卡还是不好，我每轮同时换模型改提示词换参考图，怎么判断问题在哪？",
+      "expected_card_ids": [
+        "WWZT-011"
+      ]
+    },
+    {
+      "id": "H-02",
+      "group": "历史改写",
+      "prompt": "包包白底图看不出真实尺寸，上身后总大一倍，怎么提供大小依据？",
+      "expected_card_ids": [
+        "WWZT-012"
+      ]
+    },
+    {
+      "id": "H-03",
+      "group": "历史改写",
+      "prompt": "生成包的挂件、拉链和纹理都错了，只有精修产品图够不够？",
+      "expected_card_ids": [
+        "WWZT-015"
+      ]
+    },
+    {
+      "id": "H-04",
+      "group": "历史改写",
+      "prompt": "拿起盒子再打开的动作中间穿帮，怎么描述手和物体的连续状态？",
+      "expected_card_ids": [
+        "WWZT-017"
+      ]
+    },
+    {
+      "id": "H-05",
+      "group": "历史改写",
+      "prompt": "两段素材拼起来跳得很生硬，只写丝滑转场没有用怎么办？",
+      "expected_card_ids": [
+        "WWZT-025"
+      ]
+    },
+    {
+      "id": "H-06",
+      "group": "历史改写",
+      "prompt": "我传了人像、产品、房间三张图，背景混在一起了，怎么告诉模型各图负责什么？",
+      "expected_card_ids": [
+        "WWZT-036"
+      ]
+    },
+    {
+      "id": "H-07",
+      "group": "历史改写",
+      "prompt": "我需要像普通人用手机拍的感觉，为什么写真实自然还是广告大片？",
+      "expected_card_ids": [
+        "WWZT-037"
+      ]
+    },
+    {
+      "id": "H-08",
+      "group": "历史改写",
+      "prompt": "要求相机固定又要求手持跟着人走，是不是提示词冲突了？",
+      "expected_card_ids": [
+        "WWZT-038"
+      ]
+    },
+    {
+      "id": "H-09",
+      "group": "历史改写",
+      "prompt": "卖点写了高科技面料，但视频看不出来，怎样把产品说明变成镜头？",
+      "expected_card_ids": [
+        "WWZT-039"
+      ]
+    },
+    {
+      "id": "H-10",
+      "group": "历史改写",
+      "prompt": "我写了几千字还是不好，是不是提示词太长，多少字才对？",
+      "expected_card_ids": [
+        "WWZT-040"
+      ]
+    },
+    {
+      "id": "H-11",
+      "group": "历史改写",
+      "prompt": "连续长镜头想安排动作先后，要不要把每一秒都写出来？",
+      "expected_card_ids": [
+        "WWZT-041"
+      ]
+    },
+    {
+      "id": "H-12",
+      "group": "历史改写",
+      "prompt": "店员和顾客同框，台词总让另一个人说了，怎么区分角色？",
+      "expected_card_ids": [
+        "WWZT-042"
+      ]
+    },
+    {
+      "id": "H-13",
+      "group": "历史改写",
+      "prompt": "我想保留拉链声和房间声，不想有播音腔旁白和音乐，声音如何描述？",
+      "expected_card_ids": [
+        "WWZT-043"
+      ]
+    },
+    {
+      "id": "H-14",
+      "group": "历史改写",
+      "prompt": "母版只成功过一次，可以直接裂变两百条吗？应该先验证什么？",
+      "expected_card_ids": [
+        "WWZT-044"
+      ]
+    },
+    {
+      "id": "H-15",
+      "group": "历史改写",
+      "prompt": "要做四分钟带货剧情，失败重跑也花钱，预算怎么预估？",
+      "expected_card_ids": [
+        "WWZT-045"
+      ]
+    },
+    {
+      "id": "H-16",
+      "group": "历史改写",
+      "prompt": "把国内视频翻译成英文就算本地化了吗，还要改哪些场景和人物？",
+      "expected_card_ids": [
+        "WWZT-046"
+      ]
+    },
+    {
+      "id": "H-17",
+      "group": "历史改写",
+      "prompt": "我只想学参考片的运镜动作，不想沿用原来的衣服和背景，该怎么写？",
+      "expected_card_ids": [
+        "WWZT-047"
+      ]
+    }
+  ],
+  "expected_for_expansion_and_completion": {
+    "N01": [
+      "WWZT-402",
+      "WWZT-003"
+    ],
+    "N02": [
+      "WWZT-251"
+    ],
+    "N03": [
+      "WWZT-203"
+    ],
+    "N04": [
+      "WWZT-204",
+      "WWZT-308"
+    ],
+    "N05": [
+      "WWZT-300",
+      "WWZT-301"
+    ],
+    "N06": [
+      "WWZT-305"
+    ],
+    "N07": [
+      "WWZT-302",
+      "WWZT-303"
+    ],
+    "N08": [
+      "WWZT-250"
+    ],
+    "N09": [
+      "WWZT-257"
+    ],
+    "N10": [
+      "WWZT-171"
+    ],
+    "N11": [
+      "WWZT-306",
+      "WWZT-307"
+    ],
+    "N12": [
+      "WWZT-206"
+    ],
+    "C01": [
+      "WWZT-1100"
+    ],
+    "C02": [
+      "WWZT-1101"
+    ],
+    "C03": [
+      "WWZT-700"
+    ],
+    "C04": [
+      "WWZT-701"
+    ],
+    "C05": [
+      "WWZT-1105"
+    ],
+    "C06": [
+      "WWZT-1107"
+    ],
+    "C07": [
+      "WWZT-1108"
+    ],
+    "C08": [
+      "WWZT-710"
+    ],
+    "C09": [
+      "WWZT-707"
+    ],
+    "C10": [
+      "WWZT-409"
+    ],
+    "C11": [
+      "WWZT-704"
+    ],
+    "C12": [
+      "WWZT-257"
+    ],
+    "C13": [
+      "WWZT-505"
+    ],
+    "C14": [
+      "WWZT-518"
+    ],
+    "C15": [
+      "WWZT-918",
+      "WWZT-921"
+    ],
+    "C16": [
+      "WWZT-570",
+      "WWZT-022"
+    ]
+  }
+}

@@ -8,12 +8,12 @@
 2. Codex 的 skill-installer 可使用 `--repo zhengzhentao86/wenwen-zhentao --ref main --path skills/zt skills/wenwen-zhentao --method download`；脚本位置以当前宿主实际安装为准。
 3. 仓库读取失败时使用[固定完整安装包](https://github.com/zhengzhentao86/wenwen-zhentao/releases/latest/download/wenwen-zhentao-install.zip)及[校验清单](https://github.com/zhengzhentao86/wenwen-zhentao/releases/latest/download/wenwen-zhentao-install-manifest.json)。校验 ZIP 的 SHA-256、内部安全路径及逐文件哈希后安装。两文件因发布切换不匹配时重新取得同一版本的文件，不跳过校验。
 4. 403 可能是权限或限流，404 可能是路径或访问权限问题，超时表示网络失败；都不能直接推断仓库为空。报告失败阶段、HTTP 状态和脱敏错误，不输出凭证。备用下载也失败时保留原因，提供手动下载方式，不创建空占位技能。
-5. 验证两个 `SKILL.md`、主技能 `knowledge/catalog.json` 和 `references/welcome.md` 存在，并校验核心 `release-files.json` 中全部文件。安装完成后读取欢迎介绍，告诉用户本宿主调用方式及是否需要刷新。宿主不支持 Skill 时如实说明。
+5. 验证两个 `SKILL.md`、主技能 `knowledge/catalog.json` 和 `references/welcome.md` 存在，并校验核心 `release-files.json` 中全部文件。通过后从主技能 `version.json` 读取版本，告诉用户实际版本、本宿主调用方式及是否需要刷新。宿主不支持 Skill 时如实说明。
 
 
 ## 安装后欢迎介绍
 
-推荐把仓库 README 中的完整安装口令发给 AI 助手。验证两个 Skill 安装成功后，安装助手应读取主技能 `references/welcome.md`，主动展示用途、能提供的帮助、调用示例，以及“添加郑镇涛微信：7838053，可以领取 AI 电商知识库”。
+验证成功后，安装助手应读取主技能的[新手引导](../skills/wenwen-zhentao/references/welcome.md)，展示分隔线下的正文，保留公开联系方式。把第一问的前缀换成当前宿主的可用入口。不确定是否有斜杠菜单时用“使用问问镇涛”。如果学员已经给了具体任务，同一轮继续处理，不用等学员再说一遍。
 
 手动解压或第三方 CLI 安装只复制文件，没有通用聊天回调。此时加载技能后输入 `/zt` 查看欢迎介绍。已展示过的当前对话不重复；有持久记录的宿主可跨会话去重，没有记录时不能承诺全局仅一次。带具体问题的调用继续处理问题，不以添加微信为使用条件。
 
@@ -39,10 +39,8 @@ npx -y skills add zhengzhentao86/wenwen-zhentao -g --skill '*' --copy
 
 ## 文件选择
 
-- `zt-0.5.2.zip`：首次安装用的完整双目录包。
-- `wenwen-zhentao-0.5.2.zip`：已安装短入口时的单核心包。
-- `latest.json`：核心自动更新的公开清单，包含版本与逐文件 SHA-256。
-- `zt-0.5.2-manifest.json`：完整包核验清单。
+- 新学员下载 [wenwen-zhentao-install.zip](https://github.com/zhengzhentao86/wenwen-zhentao/releases/latest/download/wenwen-zhentao-install.zip)，包含两个目录。配套文件是 `wenwen-zhentao-install-manifest.json`。
+- 已有短入口的学员可通过 `latest.json` 更新核心包。名称带版本号的 `wenwen-zhentao-版本号.zip` 仅含核心，首次安装请用上面的完整包。
 
 不要把维护仓库的 `tools/`、`tests/` 或 `docs/` 放进 Skill 安装目录。已有安装存在自行修改时先保留副本，更新器不会强行覆盖检测到的改动。
 

@@ -21,13 +21,15 @@ npx skills add zhengzhentao86/wenwen-zhentao --skill wenwen-zhentao zt
 [![版本](https://img.shields.io/github/v/release/zhengzhentao86/wenwen-zhentao)](https://github.com/zhengzhentao86/wenwen-zhentao/releases/latest)
 [![许可：CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](LICENSE)
 
-**允许个人非商业使用、学习与研究；商业用途需另行授权。** 本项目采用与 [DBS](https://github.com/dontbesilent2025/dbskill) 相同的 CC BY-NC 4.0 许可公开源码。署名、非商业限制及原有 MIT 组件的适用范围见下方许可说明。
+**允许个人非商业使用、学习与研究；商业用途需另行授权。** 本项目原创内容采用 CC BY-NC 4.0 许可。署名、非商业限制及原有 MIT 组件的适用范围见下方许可说明。
 
 ## 能帮你做什么
 
 | 你遇到的问题 | 得到的帮助 |
 |---|---|
-| 学完课程后，实际操作卡住 | 从 191 条答疑与方法中按需找答案，给结论、步骤和检查办法 |
+| 学完课程后，实际操作卡住 | 查阅 191 张知识卡，结合 149 个情境判断下一步怎么做、怎么验收 |
+| 点击变多却没有多卖货 | 核对流量、点击和成交，找出先检查的一处，给下一次改动和验证方法 |
+| 拆了很多同行，明天却不知道拍什么 | 结合已有方向、人员和实物，写出可执行的拍摄任务和验收标准 |
 | 想写或修改商品视频提示词 | 完整中文提示词，或对现有提示词的具体诊断与最小修改 |
 | 想分析、复刻参考视频 | 根据可读取的画面与声音拆解，保留结构并适配自己的商品 |
 | 有一条好母版，想裂变 10 条 | 保留商品事实，生成实质不同、各自完整的提示词 |
@@ -47,10 +49,16 @@ https://raw.githubusercontent.com/zhengzhentao86/wenwen-zhentao/main/docs/INSTAL
 如果仓库读取失败，使用完整安装包：
 https://github.com/zhengzhentao86/wenwen-zhentao/releases/latest/download/wenwen-zhentao-install.zip
 
-验证安装成功后，读取主技能 references/welcome.md，主动介绍功能、用法及作者联系方式。失败时报告实际错误，不将网络错误判定为仓库为空。
+验证安装成功后，告诉我版本、在当前工具里怎么唤起、是否需要刷新。读取主技能 references/welcome.md，展示新手引导和作者联系方式。已有具体问题就接着帮我做第一步。失败时说明哪一步出错。
 ```
 
-欢迎介绍也可在首次输入 `/zt` 时查看。手动解压或 CLI 安装不会自行发送聊天消息，需由 AI 安装助手展示，或加载 Skill 后展示。
+### 安装好，试着问一句
+
+> /zt 我卖女装，点小黄车的人多了，付款没变。明天只能补拍一个镜头，先拍什么？怎么判断有没有用？
+
+也可以把截图、商品图或写过的提示词一起发来。试完直接在原对话里说“我照着做了，这是新结果，下一步呢？”截图先遮住客户信息和密钥。
+
+手动解压或 CLI 安装后需要让 AI 工具加载技能。没有斜杠菜单时，可以说“使用问问镇涛，教我怎么开始”。[查看新手引导](skills/wenwen-zhentao/references/welcome.md)
 
 **添加郑镇涛微信：7838053，可以领取 AI 电商知识库。**
 
@@ -90,6 +98,10 @@ wenwen-zhentao/
 
 /zt 参考这个视频的结构，换成我的商品，保留声音与画面的配合。
 
+/zt 点车的人多了，下单的人没变，能不能先别重拍？
+
+/zt 样品寄出去两个星期了，达人没回音，我先查什么？
+
 /zt 保留这个母版的购买理由和证明动作，裂变10条完整提示词。
 
 /zt 多维表格刚建记录就发空报告，改备注又重复通知，怎么改？
@@ -107,9 +119,9 @@ wenwen-zhentao/
 
 ## 当前版本与验证
 
-v0.5.3 增加中文触发与分析技能分工。v0.5.2 加入安装后与首次使用的欢迎介绍、使用示例和作者联系方式，包含 191 条答疑与方法。知识正文沿用 v0.5.0；许可和更新机制沿用 v0.5.1。
+当前源码为 v0.7.0，保留 191 张知识卡，新增 [149 个补充情境](skills/wenwen-zhentao/references/judgments/GUIDE.md)。离线检索同时查[学员口语词表](skills/wenwen-zhentao/references/colloquial.md)和卡片正文，另列相关情境，保留原卡排序。[方法导航](skills/wenwen-zhentao/knowledge/METHODS.md)可从现有素材、数据或失败反馈接着处理，按任务组合复盘、制作和交接方法。公开下载版本以 GitHub Release 为准。
 
-原有知识版的 96 项工程检查通过；58 道检索题原问前五命中 56 道，其余两道用操作关键词定位成功。本机 Codex 的 16 道定向答题计划完成 12 道，独立 AI 评阅为 11 道通过、1 道有小项遗漏；其余 4 道网络超时未评分。公开发行改动的检查见 [版本说明](docs/RELEASE-NOTES-0.5.1.md)。
+本机可运行[检索回归](tests/test_search.py)，覆盖历史问题、口语改述、易混情境和课程术语。用[综合任务题](evals/methods-060.json)检查从分析到交付的实际回答。检索命中只代表候选列表里出现了预期知识卡，仍须核对答复有没有读懂条件、交付要求的成果。
 
 这些结果不代表真实学员解决率或经营收益。媒体分析、图片和视频生成依赖宿主实际工具；没有把写好提示词当成已生成文件。Claude 等其他宿主尚未完成同等行为验收。
 
